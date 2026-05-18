@@ -1,0 +1,35 @@
+/* Kolor tła dla soboty */
+.fc-day-sat {
+  background-color: #f0f8ff;
+  color: #888a85;
+}
+
+/* Kolor tła dla niedzieli */
+.fc-day-sun {
+  background-color: #f9f0ff;
+  color: red;
+}
+
+.issue-item-avatar {
+  width: 14px;
+}
+
+.fc-timegrid-event-harness-inset {
+  /*white-space: nowrap;       /* Wymusza wyświetlanie w jednej linii */
+  overflow: hidden;          /* Ukrywa tekst, który wychodzi poza div */
+  text-overflow: ellipsis;   /* Dodaje trzy kropki (...) w miejscu ucięcia */
+}
+
+.fc-timegrid-event .fc-event-main {
+  padding: 0px 0px 0px;
+}
+
+.event-desc {
+    padding: 2px;
+}
+
+span.spent-time {
+    font-size: 8px;
+    border: none;
+    /* padding: 0px 0px 0px; */
+}

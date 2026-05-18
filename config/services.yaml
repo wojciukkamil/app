@@ -7,6 +7,11 @@
 # Put parameters here that don't need to change on each machine where the app is deployed
 # https://symfony.com/doc/current/best_practices.html#use-parameters-for-application-configuration
 parameters:
+    app.jira_url: "%env(JIRA_URL)%"
+    app.jira_api_url: "%env(JIRA_API_URL)%"
+    app.jira_auth_email: "%env(JIRA_AUTH_EMAIL)%"
+    app.jira_auth_token: "%env(JIRA_AUTH_TOKEN)%"
+    timezone: '%env(APP_TIMEZONE)%'
 
 services:
     # default configuration for services in *this* file
